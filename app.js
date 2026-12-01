@@ -178,6 +178,8 @@ const BACKEND_URL = 'https://m00946476-backend-server.onrender.com';
                 lessonIds.push(this.cart[i].LessonID);
             }
 
+            
+
             const url = `${BACKEND_URL}/orders`;
             await fetch(url, {
                 method: 'POST',
